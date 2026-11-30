@@ -24,10 +24,10 @@ public class Const {
 
     ///
 
-    public static final int DEFAULT_LAYER_SIZE = 64;
+    public static final int DEFAULT_LAYER_SIZE = 256;
 
-    public static final int CHUNK_SIZE = 32;
-    public static final int TILE_SIZE = 64;
+    public static final int CHUNK_SIZE = 16;
+    public static final int TILE_SIZE = 256;
     public static final int CHUNK_FULL_SIZE = CHUNK_SIZE * TILE_SIZE;
 
     public static final int STATE_SIZE = 24;
@@ -68,11 +68,11 @@ public class Const {
     // BALANCING //
     public static final float ITEM_SPEED = 5.0f;
     public static final int ITEMS_PER_CONVEYOR = 7;
-    public static final float REFUND_PERCENTAGE = 0.25f;
-    public static final float REFUND_CONSIDERATE_PERCENTAGE = 0.8f;
+    public static final float REFUND_PERCENTAGE = 0.05f;
+    public static final float REFUND_CONSIDERATE_PERCENTAGE = 0.4f;
 
-    public static final int DEFAULT_PUMP_OUT_MAX_FLUID = 500;
-    public static final float DEFAULT_PUMP_OUT_DELAY = 0.5f;
+    public static final int DEFAULT_PUMP_OUT_MAX_FLUID = 750;
+    public static final float DEFAULT_PUMP_OUT_DELAY = 0.25f;
 
     // UI //
     public static final int BUILD_RING_ITEM_SIZE = 100;
