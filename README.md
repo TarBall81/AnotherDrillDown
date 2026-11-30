@@ -1,4 +1,4 @@
-#AnotherDrillDown
+##AnotherDrillDown
 
 ## Origin
 AnotherDrillDown is based on DrillDown, the factory-building game created by Dakror.
@@ -7,7 +7,7 @@ DrillDown and its original code are the work of Dakror: https://github.com/Dakro
 The changes made in this fork are by TarBall81.
 The project is licensed under the Apache License 2.0. See LICENSE and NOTICE.
 
-#Original Game Info:
+## Original Game Info
 This is the open-sourced codebase of the factory building game Drill Down, released in 2019 on Steam and Google Play. 
 
 Binaries for Android and PC are available at [itch.io](https://dakror.itch.io/drill-down).
