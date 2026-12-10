@@ -22,8 +22,8 @@ import de.dakror.quarry.structure.power.Substation;
 
 public class PowerNetwork {
     public static enum NetworkStrength {
-        CopperCable(450_000),
-        PowerPole(1_000_000_000),
+        CopperCable(1_000_000),
+        PowerPole(1_000_000_000_000),
 
         ;
 
