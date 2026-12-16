@@ -14,9 +14,9 @@ allprojects {
     apply plugin: "eclipse"
     apply plugin: "idea"
     
-    version = '1.0'
+    version = '1.0beta'
     ext {
-        appName = "DrillDown"
+        appName = "AnotherDrillDown"
         gdxVersion = '1.9.9'
         roboVMVersion = '2.3.9-SNAPSHOT'
         box2DLightsVersion = '1.4'
